@@ -46,9 +46,10 @@
 ###   7.	Open the file from the USB storage and select the Print option.
 
 ## Output:
+<img width="1910" height="1002" alt="Screenshot 2026-12-08 205303" src="https://github.com/user-attachments/assets/f4bf2d32-52cc-45d4-9746-bf0845cce5c3" />
 
-### Name:
-### Register Number:
+### Name:RITHIKA T
+### Register Number:26018394
 
 ## RESULT:
 ###   Thus a prototype of the given part model is developed using 3D Printer.
